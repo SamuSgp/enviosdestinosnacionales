@@ -1,0 +1,131 @@
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.carta {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    padding: 20px;
+    max-width: 800px;
+    margin: auto;
+}
+
+.titulo-carta {
+    font-size: 24px;
+    text-align: center;
+    width: 100%;
+    padding: 10px;
+    background-color: #071142;
+    color: #fff;
+}
+
+.columna-fila1 {
+    width: 50%;
+    padding: 20px;
+}
+
+.columna-fila2 {
+    width: 33%;
+    padding: 0px 20px;
+}
+
+.titulo {
+    font-weight: bold;
+}
+
+.input-container {
+    position: relative;
+}
+
+.input-icon {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.input {
+    width: 100%;
+    padding: 5px 30px 5px 40px; /* Añade espacio a la izquierda para el icono */
+}
+
+.texto {
+    text-align: center;
+}
+
+.boton-continuar {
+    display: block;
+    margin: 10px auto;
+    background: #071142;
+    color: #fff;
+    border: none;
+    padding: 15px;
+    border-radius: 5px;
+}
+.linea{
+    width: 93%;
+    background: #071142;
+    height: 1px;
+    margin: auto;
+    margin-top: 20px;
+}
+.texto{
+    font-size: 15px;
+    text-align: right;
+    padding: 5px;
+}
+.otro{
+    font-size: 15px;
+    text-align: center;
+}
+.contenedor-cartas{
+    display: flex;
+    padding: 10px;
+    margin: 10px auto;
+    max-width: 800px;
+}
+.contenedor-cartas .cartas{
+    width: 50%;
+    margin: 0px 10px;
+}
+.contenedor-cartas .titulo-carta {
+    font-size: 15px;
+    text-align: center;
+    width: 100%;
+    padding: 10px;
+    background-color: #071142;
+    color: #fff;
+}
+
+.contenedor-cartas .columna-fila1 {
+    padding: 10px 0px 10px 0px;
+}
+
+.contenedor-cartas-grandes{
+    padding: 10px;
+    max-width: 800px;
+    margin: 10px auto;
+}
+.contenedor-cartas-grandes .cartas{
+    width: 100%;
+    margin: 0px 10px;
+}
+.contenedor-cartas-grandes .titulo-carta {
+    font-size: 15px;
+    text-align: center;
+    width: 100%;
+    padding: 10px;
+    background-color: #071142;
+    color: #fff;
+}
+.contenedor-cartas-grandes .input{
+    padding: 5px; /* Añade espacio a la izquierda para el icono */
+}
